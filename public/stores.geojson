@@ -1,0 +1,1348 @@
+{
+  "type": "FeatureCollection",
+  "source": "© OpenStreetMap contributors, ODbL",
+  "timestamp": "2026-12-12T00:00:00Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.61531595,
+          45.538605700000005
+        ]
+      },
+      "properties": {
+        "id": "way/368434550",
+        "address": "4643 Northeast Sandy Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.59796295,
+          45.43224575
+        ]
+      },
+      "properties": {
+        "id": "way/371802612",
+        "address": "6303 Southeast Harmony Road",
+        "city": "Milwaukie",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.68654599999999,
+          45.577436899999995
+        ]
+      },
+      "properties": {
+        "id": "way/367187947",
+        "address": "1931 North Lombard Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.51126264999999,
+          45.5045355
+        ]
+      },
+      "properties": {
+        "id": "way/368875657",
+        "address": "14725 Southeast Division Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.54717165,
+          45.49629295
+        ]
+      },
+      "properties": {
+        "id": "way/369168482",
+        "address": "11220 Southeast Powell Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.48435810000001,
+          45.4918867
+        ]
+      },
+      "properties": {
+        "id": "way/371026729",
+        "address": "17404 Southeast Powell Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.56833965,
+          45.4077034
+        ]
+      },
+      "properties": {
+        "id": "way/371823920",
+        "address": "15970 Southeast 82nd Drive",
+        "city": "Clackamas",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.640943,
+          45.3874079
+        ]
+      },
+      "properties": {
+        "id": "way/201707853",
+        "address": "19100 Willamette Drive",
+        "city": "West Linn",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.63795884999999,
+          45.484571599999995
+        ]
+      },
+      "properties": {
+        "id": "way/286682403",
+        "address": "5311 Southeast 28th Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7526606,
+          45.46538004999999
+        ]
+      },
+      "properties": {
+        "id": "way/296246590",
+        "address": "7430 Southwest Garden Home Road",
+        "city": "Tigard",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6137894,
+          45.5708882
+        ]
+      },
+      "properties": {
+        "id": "way/368201804",
+        "address": "4705 Northeast Columbia Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.56959599999999,
+          45.5188703
+        ]
+      },
+      "properties": {
+        "id": "way/368977828",
+        "address": "575 Southeast 92nd Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6199504,
+          45.44752295
+        ]
+      },
+      "properties": {
+        "id": "way/370661682",
+        "address": "10435 Southeast 42nd Avenue",
+        "city": "Milwaukie",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5632671,
+          45.4781338
+        ]
+      },
+      "properties": {
+        "id": "node/837067300",
+        "address": "9710 Southeast Foster Road",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.601504,
+          45.5556941
+        ]
+      },
+      "properties": {
+        "id": "node/2694265256",
+        "address": "4507 Northeast 60th Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4755258,
+          45.6221768
+        ]
+      },
+      "properties": {
+        "id": "node/3902396575",
+        "address": "155 Northeast 192nd Avenue",
+        "city": "Camas",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5447852,
+          45.5331155
+        ]
+      },
+      "properties": {
+        "id": "node/4313750982",
+        "address": "11366 Northeast Halsey Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7274309,
+          45.44515575
+        ]
+      },
+      "properties": {
+        "id": "way/262584186",
+        "address": "11111 Southwest Capitol Highway",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.82660765,
+          45.48544615
+        ]
+      },
+      "properties": {
+        "id": "way/327358860",
+        "address": "4715 Southwest Murray Boulevard",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.77139944999999,
+          45.486785850000004
+        ]
+      },
+      "properties": {
+        "id": "way/331409138",
+        "address": "9145 Southwest Beaverton Hillsdale Highway",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.67836545,
+          45.50333555
+        ]
+      },
+      "properties": {
+        "id": "way/340570823",
+        "address": "30 Southwest Arthur Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.78640215,
+          45.4183156
+        ]
+      },
+      "properties": {
+        "id": "way/354112703",
+        "address": "10650 Southwest McDonald Street",
+        "city": "Tigard",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.78816739999999,
+          45.60265585
+        ]
+      },
+      "properties": {
+        "id": "way/365798795",
+        "address": "11310 Northwest Saint Helens Road",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.73396625000001,
+          45.592904250000004
+        ]
+      },
+      "properties": {
+        "id": "way/365806206",
+        "address": "6840 North Fessenden Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.75751855,
+          45.5925778
+        ]
+      },
+      "properties": {
+        "id": "way/365806215",
+        "address": "7330 North Saint Louis Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.56834674999999,
+          45.49023525
+        ]
+      },
+      "properties": {
+        "id": "way/369154986",
+        "address": "4450 Southeast 92nd Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.59971,
+          45.49052385
+        ]
+      },
+      "properties": {
+        "id": "way/543840679",
+        "address": "6144 Southeast Foster Road",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.8050124,
+          45.4761503
+        ]
+      },
+      "properties": {
+        "id": "node/848725907",
+        "address": "6000 Southwest Hall Boulevard",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3994642,
+          45.5051598
+        ]
+      },
+      "properties": {
+        "id": "node/940962948",
+        "address": "1016 Northeast Kane Drive",
+        "city": "Gresham",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.8662893,
+          45.5427769
+        ]
+      },
+      "properties": {
+        "id": "node/1647864250",
+        "address": "3160 Northwest 185th Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4136606,
+          45.5053533
+        ]
+      },
+      "properties": {
+        "id": "node/2704713064",
+        "address": "1825 Northeast Division Street",
+        "city": "Gresham",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5691751,
+          45.5047979
+        ]
+      },
+      "properties": {
+        "id": "node/5899671432",
+        "address": "9111 Southeast Division Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5367429,
+          45.5534838
+        ]
+      },
+      "properties": {
+        "id": "node/6023807666",
+        "address": "4250 Northeast 122nd Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5927555,
+          45.4164469
+        ]
+      },
+      "properties": {
+        "id": "node/7254562288",
+        "address": "6897 Southeast Thiessen Road",
+        "city": "Milwaukie",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.82783225,
+          45.4951971
+        ]
+      },
+      "properties": {
+        "id": "way/71712799",
+        "address": "14641 Southwest Millikan Way",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.57846169999999,
+          45.451655900000006
+        ]
+      },
+      "properties": {
+        "id": "way/174986502",
+        "address": "9800 Southeast 82nd Avenue",
+        "city": "Happy Valley",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.66942069999999,
+          45.42027175
+        ]
+      },
+      "properties": {
+        "id": "way/301979597",
+        "address": "505 A Avenue",
+        "city": "Lake Oswego",
+        "aliases": [
+          "node/10943139368"
+        ],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6310168,
+          45.4155772
+        ]
+      },
+      "properties": {
+        "id": "way/350685314",
+        "address": "14810 Southeast McLoughlin Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.74510285,
+          45.3823977
+        ]
+      },
+      "properties": {
+        "id": "way/418198688",
+        "address": "6630 Southwest Nyberg Street",
+        "city": "Tualatin",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.609026,
+          45.4790143
+        ]
+      },
+      "properties": {
+        "id": "node/1364852730",
+        "address": "5122 Southeast Woodstock Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6340405,
+          45.4299828
+        ]
+      },
+      "properties": {
+        "id": "node/3157057662",
+        "address": "12820 Southeast McLoughlin Boulevard",
+        "city": "Milwaukie",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.778932,
+          45.442406
+        ]
+      },
+      "properties": {
+        "id": "node/3196019964",
+        "address": "10765 Southwest Greenburg Road",
+        "city": "Tigard",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5110354,
+          45.5188196
+        ]
+      },
+      "properties": {
+        "id": "node/4868660348",
+        "address": "14750 Southeast Stark Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6452969,
+          45.5348294
+        ]
+      },
+      "properties": {
+        "id": "way/39273546",
+        "address": "2030 Northeast Broadway",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6467336,
+          45.46461805
+        ]
+      },
+      "properties": {
+        "id": "way/133301602",
+        "address": "1715 Southeast Tacoma Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.87488959999999,
+          45.495011399999996
+        ]
+      },
+      "properties": {
+        "id": "way/150570462",
+        "address": "19175 Southwest Tualatin Valley Highway",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5783426,
+          45.55306865
+        ]
+      },
+      "properties": {
+        "id": "way/180772291",
+        "address": "8215 Northeast Sandy Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.86012415,
+          45.49346325
+        ]
+      },
+      "properties": {
+        "id": "way/327356530",
+        "address": "17771 Southwest Tualatin Valley Highway",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.62155100000001,
+          45.40163565
+        ]
+      },
+      "properties": {
+        "id": "way/350911390",
+        "address": "16725 Southeast McLoughlin Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.54677465,
+          45.57033145
+        ]
+      },
+      "properties": {
+        "id": "way/388798523",
+        "address": "11549 Northeast Glenn Widing Drive",
+        "city": "Portland",
+        "aliases": [
+          "way/388798525"
+        ],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.66121079999999,
+          45.560487
+        ]
+      },
+      "properties": {
+        "id": "way/410102929",
+        "address": "5150 Northeast Martin Luther King Junior Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.61407840000001,
+          45.6422545
+        ]
+      },
+      "properties": {
+        "id": "way/474087959",
+        "address": "5600 Northeast Fourth Plain Boulevard",
+        "city": "Vancouver",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.76536475,
+          45.43309385
+        ]
+      },
+      "properties": {
+        "id": "way/577830637",
+        "address": "12045 Southwest Hall Boulevard",
+        "city": "Tigard",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7173885,
+          45.4137966
+        ]
+      },
+      "properties": {
+        "id": "way/590035639",
+        "address": "15485 Boones Ferry Road",
+        "city": "Lake Oswego",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7828379,
+          45.424347999999995
+        ]
+      },
+      "properties": {
+        "id": "way/891733664",
+        "address": "13285 Southwest Pacific Highway",
+        "city": "Tigard",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5895983,
+          45.4978083
+        ]
+      },
+      "properties": {
+        "id": "node/324193704",
+        "address": "7115 Southeast Powell Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7017049,
+          45.5567577
+        ]
+      },
+      "properties": {
+        "id": "node/11430507163",
+        "address": "4606 North Channel Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6457099,
+          45.5119627
+        ]
+      },
+      "properties": {
+        "id": "way/40478005",
+        "address": "1930 Southeast Hawthorne Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7035749,
+          45.46271005
+        ]
+      },
+      "properties": {
+        "id": "way/117449344",
+        "address": "8635 Southwest Barbur Boulevard",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.64932354999999,
+          45.5625085
+        ]
+      },
+      "properties": {
+        "id": "way/243458316",
+        "address": "1516 Northeast Killingsworth Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.55130175,
+          45.62021045
+        ]
+      },
+      "properties": {
+        "id": "way/368225652",
+        "address": "11703 Southeast Mill Plain Boulevard",
+        "city": "Vancouver",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.47511755,
+          45.5041466
+        ]
+      },
+      "properties": {
+        "id": "way/371032004",
+        "address": "18222 Southeast Division Street",
+        "city": "Gresham",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.8409558,
+          45.36814915
+        ]
+      },
+      "properties": {
+        "id": "way/496025783",
+        "address": "15900 Southwest Tualatin Sherwood Road",
+        "city": "Sherwood",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.53734985,
+          45.49687255
+        ]
+      },
+      "properties": {
+        "id": "way/498962546",
+        "address": "3500 Southeast 122nd Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.79147474999999,
+          45.4471435
+        ]
+      },
+      "properties": {
+        "id": "way/501218535",
+        "address": "10069 Southwest Nimbus Avenue",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.79360500000001,
+          45.4608485
+        ]
+      },
+      "properties": {
+        "id": "way/595917302",
+        "address": "8106 Southwest Hall Boulevard",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4767059,
+          45.53350685
+        ]
+      },
+      "properties": {
+        "id": "way/781653818",
+        "address": "1430 Northeast 181st Avenue",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.80482365,
+          45.4512009
+        ]
+      },
+      "properties": {
+        "id": "way/345173786",
+        "address": "9510 Southwest 125th Avenue",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.47034205,
+          45.52084815
+        ]
+      },
+      "properties": {
+        "id": "way/368839215",
+        "address": "18735 East Burnside Street",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.8403905,
+          45.5202783
+        ]
+      },
+      "properties": {
+        "id": "way/168386824",
+        "address": "75 Northwest 158th Avenue",
+        "city": "Beaverton",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.50469735,
+          45.6152405
+        ]
+      },
+      "properties": {
+        "id": "way/396506152",
+        "address": "900 Southeast 164th Avenue",
+        "city": "Vancouver",
+        "aliases": [
+          "way/396506153"
+        ],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5732854,
+          45.6206229
+        ]
+      },
+      "properties": {
+        "id": "way/426513970",
+        "address": "9701 East Mill Plain Boulevard",
+        "city": "Vancouver",
+        "aliases": [
+          "way/426513972"
+        ],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.52293275,
+          45.61782255
+        ]
+      },
+      "properties": {
+        "id": "way/611863290",
+        "address": "14516 Southeast Mill Plain Boulevard",
+        "city": "Vancouver",
+        "aliases": [
+          "way/1237142097"
+        ],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6051142,
+          45.3568169
+        ]
+      },
+      "properties": {
+        "id": "way/352182396",
+        "address": "705 Washington Street",
+        "city": "Oregon City",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5816096,
+          45.4217778
+        ]
+      },
+      "properties": {
+        "id": "node/13115838699",
+        "address": "7800 Southeast Lake Road",
+        "city": "Portland",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.574134,
+          45.57998105
+        ]
+      },
+      "properties": {
+        "id": "way/712697568",
+        "address": "",
+        "city": "",
+        "aliases": [
+          "way/712697566",
+          "way/682134132"
+        ],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5590055,
+          45.5178865
+        ]
+      },
+      "properties": {
+        "id": "node/3426133693",
+        "address": "",
+        "city": "",
+        "aliases": [],
+        "unverified": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.53506195,
+          45.6235877
+        ]
+      },
+      "properties": {
+        "id": "way/405404768",
+        "address": "",
+        "city": "",
+        "aliases": [
+          "way/405404769"
+        ],
+        "unverified": true
+      }
+    }
+  ]
+}
