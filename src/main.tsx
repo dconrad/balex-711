@@ -20,16 +20,21 @@ import {
   Trash2,
   ArrowUpDown,
   MapPin,
+  CupSoda,
 } from "lucide-react";
 import {
-  local,
-  parse,
+  sightings,
+  unique,
+  flavorKey,
+  clean,
   categories,
   score,
   saved,
   type Data,
   type Visit,
 } from "./data";
+import { local, archive, unpack } from "./storage";
+import { Gallery, Flavors, PhotoPicker, Finder } from "./Discover";
 import Scenery from "./Scenery";
 import "./style.css";
 type Place = {
@@ -47,7 +52,7 @@ const today = () =>
   new Date(Date.now() - new Date().getTimezoneOffset() * 60000)
     .toISOString()
     .slice(0, 10);
-const pages = ["Map", "Leaderboard", "Badges", "Settings"];
+const pages = ["Map", "Leaderboard", "Slurpees", "Badges", "Settings"];
 function Atlas({
   rows,
   select,
@@ -205,23 +210,30 @@ function Board({
 }
 function Editor({
   initial,
+  known,
   weights,
   save,
   cancel,
 }: {
   initial: Visit;
+  known: string[];
   weights: number[];
   save: (v: Visit) => void;
   cancel: () => void;
 }) {
   const [v, set] = useState(initial);
+  const [busy, setBusy] = useState(false);
+  const [draft, write] = useState("");
+  const selected = v.flavors ?? [];
+  const withDraft = () =>
+    clean(draft) ? unique([...selected, draft]) : selected;
   const keys = useRef(initial.items.map((_, i) => i));
   const serial = useRef(initial.items.length);
   return (
     <form
       onSubmit={(e) => {
         e.preventDefault();
-        save(v);
+        if (!busy) save({ ...v, flavors: withDraft() });
       }}
     >
       <label>
@@ -258,6 +270,44 @@ function Editor({
           </div>
         </div>
       ))}
+      <Flavors
+        known={known}
+        selected={selected}
+        draft={draft}
+        write={write}
+        add={() => {
+          set({ ...v, flavors: withDraft() });
+          write("");
+        }}
+        toggle={(name) => {
+          const remaining = selected.filter(
+            (f) => flavorKey(f) !== flavorKey(name),
+          );
+          set({
+            ...v,
+            flavors:
+              remaining.length === selected.length
+                ? [...selected, name]
+                : remaining,
+          });
+        }}
+      />
+      <PhotoPicker
+        busy={busy}
+        setBusy={setBusy}
+        append={(photos) =>
+          set((prev) => ({
+            ...prev,
+            photos: [...(prev.photos ?? []), ...photos],
+          }))
+        }
+      />
+      <Gallery
+        photos={v.photos}
+        remove={(i) =>
+          set({ ...v, photos: v.photos?.filter((_, j) => i !== j) })
+        }
+      />
       <h3>Purchases · {money(saved(v))} saved</h3>
       {v.items.map((p, i) => (
         <div className="purchase" key={keys.current[i]}>
@@ -320,7 +370,9 @@ function Editor({
         <button type="button" onClick={cancel}>
           Cancel
         </button>
-        <button className="primary">Save visit</button>
+        <button disabled={busy} className="primary">
+          Save visit
+        </button>
       </div>
     </form>
   );
@@ -345,6 +397,7 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
       total: history.reduce((a, v) => a + saved(v), 0),
     };
   });
+  const discovery = sightings(rows);
   const active = rows.find((r) => r.id === id);
   const remaining = rows.filter((r) => !r.history.length),
     count = rows.length - remaining.length,
@@ -368,18 +421,20 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
       alert("Could not save. Check your entries and available device storage.");
     }
   }
-  function backup() {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(
-      new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }),
-    );
-    a.download = "balex-" + today() + ".json";
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+  async function backup() {
+    try {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(await archive(data));
+      a.download = "balex-" + today() + ".json";
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    } catch {
+      alert("Unable to export photos. Check available storage.");
+    }
   }
   async function restore(file: File) {
     try {
-      const next = parse(await file.text());
+      const next = await unpack(await file.text());
       if (
         next.visits.some(
           (v) =>
@@ -391,7 +446,7 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
         throw Error();
       if (
         confirm(
-          "Replace all local records and weights with this backup (" +
+          "Replace all local visits, photos and weights with this backup (" +
             next.visits.length +
             " visits)?",
         )
@@ -415,6 +470,7 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
       "Give a Slurpee selection 5 stars",
       visits.some((v) => v.ratings[1] === 5),
     ],
+    ...discovery.badges,
     ["Omniscient Balex", "Conquer every store", !remaining.length],
   ];
   return (
@@ -426,7 +482,7 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
             Balex’s 7-Eleven <em>Conquest</em>
           </h1>
           <nav>
-            {[MapIcon, Trophy, Award, Settings].map((Icon, i) => (
+            {[MapIcon, Trophy, CupSoda, Award, Settings].map((Icon, i) => (
               <button
                 key={i}
                 className={page === i ? "on" : ""}
@@ -505,6 +561,8 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
         ) : page === 1 ? (
           <Board rows={rows} select={select} />
         ) : page === 2 ? (
+          <Finder rows={rows} flavors={discovery.flavors} select={select} />
+        ) : page === 3 ? (
           <section>
             <h2>
               Badges · {badges.filter((b) => b[2]).length} / {badges.length}
@@ -545,8 +603,9 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
             ))}
             <h3>Local backup</h3>
             <p>
-              Visits stay on this device. Export before clearing browser data or
-              switching phones.
+              Backups include private photos, flavors, visits and weights. Keep
+              the file private. Export before clearing browser data or switching
+              phones.
             </p>
             <div className="actions">
               <button className="primary" onClick={backup}>
@@ -615,6 +674,7 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
             {edit ? (
               <Editor
                 initial={edit}
+                known={discovery.flavors.map((f) => f.name)}
                 weights={weights}
                 cancel={() => open(null)}
                 save={(v) =>
@@ -667,7 +727,21 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
                     <summary>
                       {v.date} · {Math.round(score(v.ratings, weights))}/100 ·{" "}
                       {money(saved(v))} saved
+                      {v.photos?.length || v.flavors?.length ? (
+                        <small>
+                          {v.flavors?.length ?? 0}{" "}
+                          {v.flavors?.length === 1 ? "flavor" : "flavors"} ·{" "}
+                          {v.photos?.length ?? 0}{" "}
+                          {v.photos?.length === 1 ? "photo" : "photos"}
+                        </small>
+                      ) : null}
                     </summary>
+                    {!!v.flavors?.length && (
+                      <p className="flavorList">
+                        Slurpees · {v.flavors.join(", ")}
+                      </p>
+                    )}
+                    <Gallery photos={v.photos} />
                     {categories.map((c, i) => (
                       <p key={c}>
                         {c} · {v.ratings[i]}/5
@@ -682,7 +756,9 @@ function App({ places, initial }: { places: Place[]; initial: Data }) {
                       <button onClick={() => open(v)}>Edit</button>
                       <button
                         onClick={() =>
-                          confirm("Delete this visit and its purchases?") &&
+                          confirm(
+                            "Delete this visit, its photos, flavors and purchases?",
+                          ) &&
                           persist({
                             ...data,
                             visits: visits.filter((a) => a.id !== v.id),

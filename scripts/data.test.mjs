@@ -42,3 +42,66 @@ test("unique OSM IDs and Portland area points", () => {
     assert.equal(typeof f.properties.unverified, "boolean");
   }
 });
+
+import { sightings, unique } from "../src/data.ts";
+test("flavors ignore case and extra spaces, preserve history and latest sighting", () => {
+  assert.deepEqual(unique([" Lime   Ice", "lime ice", "Berry"]), [
+    "Lime Ice",
+    "Berry",
+  ]);
+  const recent = {
+    ...visit,
+    date: "2026-12-10",
+    flavors: ["Lime Ice", "Berry"],
+  };
+  const old = { ...recent, date: "2026-11-10", flavors: ["lime ice"] };
+  const { flavors } = sightings([
+    { id: "a", history: [recent, old] },
+    { id: "b", history: [old] },
+  ]);
+  assert.equal(flavors[0].count, 1);
+  assert.equal(flavors[1].stores.size, 2);
+  assert.equal(flavors[1].count, 3);
+  assert.equal(flavors[1].stores.get("a").date, recent.date);
+});
+test("all six discovery badges, with different stores and $5 threshold", () => {
+  const photo = {
+    ...visit,
+    photos: [new Blob(["photo"])],
+    items: [{ original: 500, paid: 0 }],
+    flavors: Array.from({ length: 25 }, (_, i) => "Flavor " + i),
+  };
+  const rows = Array.from({ length: 10 }, (_, i) => ({
+    id: String(i),
+    history: [{ ...photo, flavors: i ? [] : photo.flavors }],
+  }));
+  const flags = (r) => sightings(r).badges.map((b) => b[2]);
+  assert.deepEqual(flags(rows), Array(6).fill(true));
+  const low = {
+    ...photo,
+    items: [{ original: 499, paid: 0 }],
+    flavors: ["Ice"],
+  };
+  assert.deepEqual(
+    flags([
+      { id: "a", history: Array(10).fill(low) },
+      { id: "b", history: [low] },
+    ]),
+    Array(6).fill(false),
+  );
+  assert.deepEqual(
+    flags([
+      { id: "a", history: [{ ...photo, flavors: photo.flavors.slice(0, 10) }] },
+    ]),
+    [false, true, true, true, false, true],
+  );
+});
+test("legacy parser rejects malformed flavors and untrusted photo URLs", () => {
+  for (const extra of [
+    { flavors: [42] },
+    { photos: ["https://example.org/photo"] },
+  ])
+    assert.throws(() =>
+      parse(JSON.stringify({ ...defaults, visits: [{ ...visit, ...extra }] })),
+    );
+});

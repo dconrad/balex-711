@@ -547,3 +547,157 @@ summary {
     font-size: 17px;
   }
 }
+.chips,
+.newFlavor,
+.finder h2,
+.record,
+.spot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.chips {
+  flex-wrap: wrap;
+  margin: 14px 0;
+  max-height: 220px;
+  overflow: auto;
+}
+.chips button {
+  padding: 10px 13px;
+  border-radius: 22px;
+  border: 1px solid #ccdcd0;
+  background: #fff;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.chips button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+.chips button[aria-pressed="true"]:before {
+  content: "✓";
+}
+.newFlavor input {
+  flex: 1;
+  font-size: 16px;
+  width: 0;
+}
+.newFlavor button {
+  background: #e2f3e9;
+  color: #06583c;
+}
+.finder h2 svg {
+  color: #df5125;
+}
+.record,
+.spot {
+  width: 100%;
+  justify-content: space-between;
+  text-align: left;
+  line-height: 1.6;
+}
+.record,
+.record:hover {
+  background: #064837;
+  color: #fff9e4;
+  margin: 18px 0;
+  padding: 16px;
+}
+.record small {
+  color: #ffd39d;
+}
+.record strong {
+  font-size: 26px;
+}
+.spot {
+  border-bottom: 1px solid var(--line);
+}
+.finder summary,
+.flavorList {
+  overflow-wrap: anywhere;
+}
+.finder summary small {
+  padding: 4px 0 0 17px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 12px 0;
+}
+.gallery > div {
+  position: relative;
+  min-width: 0;
+}
+.gallery button {
+  padding: 0;
+}
+.gallery > div > button:first-child,
+.gallery > div img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+.gallery .remove,
+.viewer button {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  background: #102821de;
+  color: white;
+  border-radius: 50%;
+}
+dialog.viewer {
+  background: #12231f;
+  padding: 0;
+  width: min(94vw, 960px);
+  border: 0;
+  margin: auto;
+}
+.viewer img {
+  display: block;
+  object-fit: contain;
+  width: 100%;
+  max-height: 88dvh;
+}
+.viewer button {
+  width: 44px;
+  height: 44px;
+}
+.badge svg {
+  flex-shrink: 0;
+}
+@media (max-width: 1050px) and (min-width: 761px) {
+  nav button {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+@media (max-width: 760px) {
+  nav {
+    gap: 0;
+  }
+  nav button {
+    padding: 10px 2px;
+  }
+  .finder input {
+    font-size: 16px;
+  }
+}
+@media (max-width: 365px) {
+  nav button {
+    font-size: 10px;
+  }
+  .actions button {
+    font-size: 13px;
+  }
+  .chips {
+    gap: 5px;
+  }
+}
